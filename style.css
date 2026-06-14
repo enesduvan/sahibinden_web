@@ -1,0 +1,318 @@
+/* ==============================================================
+   Sahibinden Ultra-Dark Premium & Glassmorphism Tema
+============================================================== */
+:root {
+    --clr-app-bg: #0f0f0f;         /* OLED Dark Arka Plan */
+    --clr-card-bg: rgba(26, 26, 26, 0.45); /* #1a1a1a tabanlı transparantlık (Glass) */
+    --clr-shb-yellow: #ffdc00;
+    --clr-shb-yellow-glow: rgba(255, 220, 0, 0.4);
+    
+    --clr-glass-border: rgba(255, 255, 255, 0.05); /* Cam Kenarlık */
+    --clr-glass-hover: rgba(255, 255, 255, 0.08);
+
+    --font-family-base: 'Poppins', sans-serif;
+    --radius-premium: 16px;
+}
+
+/* ==============================================================
+   GENEL AYARLAR VE SCROLLBAR
+============================================================== */
+body.dark-body {
+    font-family: var(--font-family-base);
+    background-color: var(--clr-app-bg);
+    color: #e0e0e0;
+    -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0f0f0f; 
+}
+::-webkit-scrollbar-thumb {
+    background: #333; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+}
+
+/* ==============================================================
+   HEADER (Glassmorphic & Blur)
+============================================================== */
+.glass-header {
+    background-color: rgba(15, 15, 15, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--clr-glass-border);
+    transition: all 0.3s ease;
+}
+
+.logo-text {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+.logo-yellow {
+    color: var(--clr-shb-yellow);
+    text-shadow: 0 0 10px rgba(255, 220, 0, 0.2); /* İnce bir parlama */
+}
+
+/* Arama Çubuğu */
+.glass-input {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--clr-glass-border);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.glass-input:focus-within {
+    border-color: var(--clr-shb-yellow);
+    box-shadow: 0 0 15px var(--clr-shb-yellow-glow) !important;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.custom-search-input:focus {
+    outline: none !important;
+    box-shadow: none !important; 
+}
+.custom-search-input::placeholder {
+    color: rgba(255,255,255,0.4);
+}
+
+.search-icon-btn {
+    transition: color 0.3s;
+}
+.glass-input:focus-within .search-icon-btn {
+    color: var(--clr-shb-yellow) !important;
+}
+
+.nav-link-custom {
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.nav-link-custom:hover {
+    color: var(--clr-shb-yellow) !important;
+}
+
+/* İlan Ver Butonu (Sarı Glow) */
+.btn-glow-yellow {
+    background-color: transparent;
+    color: var(--clr-shb-yellow);
+    border: 1px solid var(--clr-shb-yellow);
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+.btn-glow-yellow:hover {
+    background-color: var(--clr-shb-yellow);
+    color: #000;
+    box-shadow: 0 0 20px var(--clr-shb-yellow-glow);
+    transform: translateY(-2px);
+}
+
+/* ==============================================================
+   AKORDEON SOL MENÜ (Sidebar)
+============================================================== */
+.sidebar-menu {
+    position: sticky;
+    top: 90px;
+    height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+/* Akordeon Ana Öğeler */
+.glass-accordion-item {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.glass-accordion-button {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 12px 10px;
+    border-radius: 8px !important;
+    transition: all 0.3s ease;
+    border-left: 2px solid transparent !important;
+}
+
+.glass-accordion-button:hover {
+    background-color: rgba(255, 255, 255, 0.03) !important;
+    border-left: 2px solid var(--clr-shb-yellow) !important;
+    color: var(--clr-shb-yellow) !important;
+}
+.glass-accordion-button:hover .sidebar-icon {
+    color: var(--clr-shb-yellow) !important;
+}
+
+.glass-accordion-button:not(.collapsed) {
+    color: var(--clr-shb-yellow) !important;
+    box-shadow: none;
+}
+.glass-accordion-button:not(.collapsed) .sidebar-icon {
+    color: var(--clr-shb-yellow) !important;
+}
+
+.glass-badge {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    font-weight: 500;
+    font-size: 11px;
+    border-radius: 6px;
+    backdrop-filter: blur(5px);
+}
+
+/* Buton Aç/Kapa Ok İşareti Rengi */
+.accordion-button::after {
+    filter: invert(1);
+    opacity: 0.5;
+}
+.accordion-button:not(.collapsed)::after {
+    filter: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffdc00'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* Alt Kategoriler */
+.sub-menu {
+    border-left: 1px solid rgba(255,255,255,0.05);
+    margin-left: 20px !important; /* Margin-left efekti */
+    padding-left: 15px;
+}
+.sub-item {
+    display: flex;
+    align-items: center;
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 300; /* Daha ince font */
+    padding: 8px 0;
+    transition: all 0.2s;
+}
+.sub-item i {
+    font-size: 10px;
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.2s;
+    transform: translateX(-10px);
+}
+.sub-item:hover {
+    color: #fff;
+    transform: translateX(4px);
+}
+.sub-item:hover i {
+    opacity: 1;
+    transform: translateX(0);
+    color: var(--clr-shb-yellow);
+}
+
+/* ==============================================================
+   GLASSMORPHISM SHOWCASE KARTLARI (Vitrin)
+============================================================== */
+.view-all-link {
+    transition: color 0.2s;
+}
+.view-all-link:hover {
+    color: var(--clr-shb-yellow) !important;
+}
+
+.glass-card {
+    background: var(--clr-card-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--clr-glass-border) !important;
+    border-radius: var(--radius-premium);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.glass-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 220, 0, 0.3) !important; /* Sarı parlamaya yakın bir hover efekti */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5), 0 0 20px rgba(255, 220, 0, 0.05);
+    cursor: pointer;
+}
+
+/* Resim Yönetimi ve Hover Büyüme (Scale) */
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden; 
+    border-top-left-radius: var(--radius-premium);
+    border-top-right-radius: var(--radius-premium);
+    background-color: #111;
+}
+.card-img-wrapper::before {
+    content: "";
+    display: block;
+    padding-top: 66.66%; 
+}
+.card-img-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.glass-card:hover .card-img-top {
+    transform: scale(1.1); 
+}
+
+/* Favorilere Ekle Butonu */
+.fav-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    z-index: 2;
+    opacity: 0; /* Başlangıçta gizli */
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+.glass-card:hover .fav-btn {
+    opacity: 1; /* Hover ile göster */
+    transform: translateY(0);
+}
+.fav-btn:hover {
+    background: rgba(255, 0, 0, 0.8);
+    color: white;
+    border-color: red;
+}
+.fav-btn:hover i {
+    font-weight: 900; /* Soliday (kalp dolu) görünüme geçiş hissi için */
+}
+
+/* İçerik Metinleri */
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.price-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.icons-row span {
+    background: rgba(255,255,255,0.05);
+    padding: 4px 8px;
+    border-radius: 4px;
+}

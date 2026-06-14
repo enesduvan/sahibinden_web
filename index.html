@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahibinden Ultra-Dark Premium</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Özel CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-body">
+    <!-- Header -->
+    <header class="glass-header sticky-top py-3">
+        <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between px-4">
+            <a href="index.html" class="text-decoration-none logo-text d-flex align-items-center mb-2 mb-md-0">
+                <span class="logo-yellow">sahibinden</span><span class="text-white">.com</span>
+            </a>
+            <div class="search-bar flex-grow-1 mx-md-5 mb-2 mb-md-0 order-3 order-md-2">
+                <div class="input-group search-input-group glass-input">
+                    <input type="text" class="form-control border-0 bg-transparent text-white custom-search-input" placeholder="Kelime, ilan no veya mağaza adı ile ara" aria-label="Arama">
+                    <button class="btn border-0 text-white-50 search-icon-btn d-flex align-items-center justify-content-center px-4">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="header-right d-flex align-items-center order-2 order-md-3 gap-4">
+                <div class="user-links d-none d-sm-flex gap-3">
+                    <a href="#" class="text-white text-decoration-none nav-link-custom"><i class="far fa-user me-1 text-white-50"></i> Giriş Yap</a>
+                    <a href="#" class="text-white text-decoration-none nav-link-custom">Üye Ol</a>
+                </div>
+                <!-- İlan Ver Linki Güncellendi -->
+                <a href="ilan-ver.html" class="btn btn-glow-yellow d-flex align-items-center gap-2">
+                    <i class="fas fa-plus-circle"></i> Ücretsiz İlan Ver
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container-fluid min-vh-100">
+        <div class="row pt-4 px-3">
+            <!-- Sidebar -->
+            <aside class="col-lg-3 col-xl-2 d-none d-lg-block sidebar-menu pe-4">
+                <div class="accordion accordion-flush" id="sidebarAccordion">
+                    <div class="accordion-item glass-accordion-item mb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button glass-accordion-button text-white" type="button" data-bs-toggle="collapse" data-bs-target="#emlakCollapse" aria-expanded="true">
+                                <i class="fas fa-home fw-light me-3 sidebar-icon text-white-50"></i> Emlak
+                                <span class="badge glass-badge ms-auto">2.1M</span>
+                            </button>
+                        </h2>
+                        <div id="emlakCollapse" class="accordion-collapse collapse show" data-bs-parent="#sidebarAccordion">
+                            <div class="accordion-body p-0 pt-2 pb-3">
+                                <ul class="list-unstyled sub-menu m-0">
+                                    <li><a href="#" class="sub-item">Daire <i class="fas fa-angle-right ms-auto"></i></a></li>
+                                    <li><a href="#" class="sub-item">Rezidans <i class="fas fa-angle-right ms-auto"></i></a></li>
+                                    <li><a href="#" class="sub-item">Müstakil <i class="fas fa-angle-right ms-auto"></i></a></li>
+                                    <li><a href="#" class="sub-item">Arsa <i class="fas fa-angle-right ms-auto"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-accordion-item mb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed glass-accordion-button text-white" type="button" data-bs-toggle="collapse" data-bs-target="#vasitaCollapse" aria-expanded="false">
+                                <i class="fas fa-car fw-light me-3 sidebar-icon text-white-50"></i> Vasıta
+                                <span class="badge glass-badge ms-auto">1.4M</span>
+                            </button>
+                        </h2>
+                        <div id="vasitaCollapse" class="accordion-collapse collapse" data-bs-parent="#sidebarAccordion">
+                            <div class="accordion-body p-0 pt-2 pb-3">
+                                <ul class="list-unstyled sub-menu m-0">
+                                    <li><a href="#" class="sub-item">Otomobil</a></li>
+                                    <li><a href="#" class="sub-item">Arazi, SUV & Pick-up</a></li>
+                                    <li><a href="#" class="sub-item">Motosiklet</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-accordion-item mb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed glass-accordion-button text-white" type="button">
+                                <i class="fas fa-cogs fw-light me-3 sidebar-icon text-white-50"></i> Yedek Parça
+                                <span class="badge glass-badge ms-auto">450K</span>
+                            </button>
+                        </h2>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Vitrin -->
+            <main class="col-lg-9 col-xl-10 col-12 pb-5">
+                <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-dark pb-3">
+                    <h4 class="fw-bold m-0 text-white d-flex align-items-center gap-2">
+                        <i class="fas fa-fire" style="color: var(--clr-shb-yellow);"></i> Anasayfa Vitrini
+                    </h4>
+                </div>
+
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 row-cols-xxl-5 g-4 mb-4">
+                    
+                    <!-- Kart 1 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/sports,car?random=1" class="card-img-top" alt="Otomobil">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Sahibinden temiz bakımlı aile arabası</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>İstanbul, Kadıköy</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-tachometer-alt"></i> 45.000 km</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-calendar-alt"></i> 2020</span>
+                                    </div>
+                                    <p class="price-text mb-0">850.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 2 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/house,luxury?random=2" class="card-img-top" alt="Ev">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Boğaz Manzaralı Ultra Lüks 4+1 Rezidans</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>İstanbul, Beşiktaş</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-bed"></i> 4+1</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-ruler-combined"></i> 220 m²</span>
+                                    </div>
+                                    <p class="price-text mb-0">28.500.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 3 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/macbook,laptop?random=3" class="card-img-top" alt="Bilgisayar">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Üst Düzey Oyuncu Laptop - RTX 4080</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>Ankara, Çankaya</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-microchip"></i> i9</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-memory"></i> 32GB</span>
+                                    </div>
+                                    <p class="price-text mb-0">85.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 4 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/motorcycle?random=4" class="card-img-top" alt="Motosiklet">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">2023 Ducati Panigale Garaj Motoru</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>İzmir, Bornova</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-tachometer-alt"></i> 5k km</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-calendar-alt"></i> 2023</span>
+                                    </div>
+                                    <p class="price-text mb-0">1.200.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 5 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/villa,pool?random=5" class="card-img-top" alt="Ev">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Bodrum Özel Havuzlu Müstakil Villa</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>Muğla, Bodrum</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-bed"></i> 5+2</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-swimming-pool"></i> Var</span>
+                                    </div>
+                                    <p class="price-text mb-0">45.000.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 6 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/iphone,smartphone?random=6" class="card-img-top" alt="Telefon">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Sıfır İphone 15 Pro Max 256 GB Titanyum</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>İstanbul, Şişli</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-mobile-alt"></i> Sıfır</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-box"></i> Kutulu</span>
+                                    </div>
+                                    <p class="price-text mb-0">73.500 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 7 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/suv,car?random=7" class="card-img-top" alt="Araba">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">2021 Model Hibrid SUV Kazasız Boyasız</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>Antalya, Muratpaşa</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-tachometer-alt"></i> 60k km</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-gas-pump"></i> Hibrid</span>
+                                    </div>
+                                    <p class="price-text mb-0">1.850.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 8 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/ipad,tablet?random=8" class="card-img-top" alt="Tablet">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">iPad Pro M2 Kalem ve Klavye Dahil Set</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>Bursa, Nilüfer</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-tablet-alt"></i> 12.9"</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-battery-full"></i> %100</span>
+                                    </div>
+                                    <p class="price-text mb-0">38.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 9 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/cabin,forest?random=9" class="card-img-top" alt="Ev">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Sapanca Doğayla İç İçe Bungalov Arazi</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>Sakarya, Sapanca</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-bed"></i> 2+1</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-tree"></i> Doğa</span>
+                                    </div>
+                                    <p class="price-text mb-0">9.500.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart 10 -->
+                    <div class="col">
+                        <div class="card glass-card h-100">
+                            <div class="card-img-wrapper">
+                                <img src="https://loremflickr.com/400/300/watch,rolex?random=10" class="card-img-top" alt="Saat">
+                                <button class="btn fav-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="card-body d-flex flex-column p-4">
+                                <h6 class="card-title text-white mb-2 fw-semibold text-truncate-2">Rolex Submariner Date Orijinal Kutulu</h6>
+                                <p class="card-text text-white-50 small mb-3"><i class="fas fa-map-marker-alt me-1" style="color: var(--clr-shb-yellow);"></i>İstanbul, Nişantaşı</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex gap-3 mb-2 text-white-50 small icons-row">
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-clock"></i> Otomatik</span>
+                                        <span class="d-flex align-items-center gap-1"><i class="fas fa-certificate"></i> Orijinal</span>
+                                    </div>
+                                    <p class="price-text mb-0">450.000 TL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

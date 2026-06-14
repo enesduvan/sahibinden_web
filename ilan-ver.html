@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İlan Ver - Sahibinden Ultra-Dark Premium</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Özel CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Özel İlan Form CSS -->
+    <style>
+        .form-glass-control {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border-radius: 8px;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+        .form-glass-control:focus {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-color: var(--clr-shb-yellow);
+            color: #fff;
+            box-shadow: 0 0 10px var(--clr-shb-yellow-glow);
+            outline: none;
+        }
+        .form-glass-control::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+        .form-label {
+            color: #e0e0e0;
+            font-weight: 500;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        /* Select elementi karanlık mod ayarları */
+        select.form-glass-control option {
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+        /* Görsel yükleme alanı özelleştirmesi */
+        .upload-area {
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            background-color: rgba(255, 255, 255, 0.01);
+            text-align: center;
+            padding: 40px 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .upload-area:hover {
+            background-color: rgba(255, 255, 255, 0.03);
+            border-color: var(--clr-shb-yellow);
+        }
+        .upload-icon {
+            font-size: 3rem;
+            color: var(--clr-shb-yellow);
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="dark-body">
+
+    <!-- Header -->
+    <header class="glass-header sticky-top py-3">
+        <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between px-4">
+            <a href="index.html" class="text-decoration-none logo-text d-flex align-items-center mb-2 mb-md-0">
+                <span class="logo-yellow">sahibinden</span><span class="text-white">.com</span>
+            </a>
+            
+            <div class="header-right d-flex align-items-center order-2 order-md-3 ms-auto gap-4">
+                <div class="user-links d-none d-sm-flex gap-3">
+                    <a href="index.html" class="text-white text-decoration-none nav-link-custom"><i class="fas fa-arrow-left me-1"></i> Anasayfaya Dön</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Form Content -->
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-7">
+                
+                <!-- Başlık -->
+                <div class="d-flex align-items-center mb-4 gap-3">
+                    <i class="fas fa-magic text-warning fs-3"></i>
+                    <div>
+                        <h2 class="text-white fw-bold mb-0">Hızlı İlan Ver</h2>
+                        <p class="text-white-50 mb-0 small">Milyonlarca alıcıya dakikalar içinde ulaşın</p>
+                    </div>
+                </div>
+
+                <!-- Glassmorphism Form Cartı -->
+                <div class="card glass-card p-4 p-md-5">
+                    
+                    <form onsubmit="event.preventDefault(); alert('Bu bir prototiptir. Gerçekte buralar veri tabanına işleyecekti 😉'); window.location.href='index.html';">
+                        
+                        <!-- Kategori Seçimi -->
+                        <div class="mb-4">
+                            <label class="form-label" for="categorySelect">Kategori</label>
+                            <select class="form-select form-glass-control" id="categorySelect" required>
+                                <option value="" disabled selected>Kategori Seçiniz...</option>
+                                <option value="1">Emlak > Konut</option>
+                                <option value="2">Emlak > İş Yeri</option>
+                                <option value="3">Vasıta > Otomobil</option>
+                                <option value="4">Vasıta > Motosiklet</option>
+                                <option value="5">İkinci El ve Sıfır Alışveriş > Bilgisayar</option>
+                            </select>
+                        </div>
+
+                        <!-- İlan Başlığı -->
+                        <div class="mb-4">
+                            <label class="form-label" for="adTitle">İlan Başlığı</label>
+                            <input type="text" class="form-control form-glass-control" id="adTitle" placeholder="Örn: Sahibinden temiz aile arabası..." required>
+                        </div>
+
+                        <!-- Fiyat -->
+                        <div class="mb-4">
+                            <label class="form-label" for="adPrice">Fiyat (TL)</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-transparent text-white-50 border-end-0 border" style="border-color: rgba(255,255,255,0.1) !important;">₺</span>
+                                <input type="number" class="form-control form-glass-control border-start-0" id="adPrice" placeholder="Örn: 850000" required>
+                            </div>
+                        </div>
+
+                        <!-- Fotoğraf Yükleme Alanı (Dummy) -->
+                        <div class="mb-4">
+                            <label class="form-label">Fotoğraflar</label>
+                            <div class="upload-area" onclick="document.getElementById('fileUpload').click()">
+                                <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                                <h5 class="text-white mb-2 fw-medium">Fotoğraf Yüklemek İçin Tıklayın</h5>
+                                <p class="text-white-50 small mb-0">Formatlar: JPG, PNG (Maks 10MB)</p>
+                                <input type="file" id="fileUpload" class="d-none" multiple accept="image/*">
+                            </div>
+                        </div>
+
+                        <!-- Açıklama -->
+                        <div class="mb-5">
+                            <label class="form-label" for="adDescription">İlan Açıklaması</label>
+                            <textarea class="form-control form-glass-control" id="adDescription" rows="5" placeholder="İlanınızın detaylarını, kullanım durumunu ve öne çıkan özelliklerini buraya yazın..."></textarea>
+                        </div>
+
+                        <!-- Butonlar -->
+                        <div class="d-flex justify-content-end gap-3">
+                            <a href="index.html" class="btn text-white-50 bg-transparent px-4 border-0" style="font-weight: 500;">İptal</a>
+                            <button type="submit" class="btn btn-glow-yellow px-5 py-2" style="font-size: 16px;">
+                                İlani Yayınla <i class="fas fa-paper-plane ms-2"></i>
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
